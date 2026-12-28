@@ -38,7 +38,7 @@ Outputs: an open dataset (CSV and Parquet, CC-BY, Zenodo DOI) with a page-level 
 
 ## Method lineage
 
-The audit method comes from my stellar-spectra paper: "Interventional masked-line ablation reveals partial shortcut learning in a LightGBM MK classifier of Gaia-ESO UVES spectra" (sole author; completed manuscript, May 2026; Zenodo deposit; arXiv submission pending). Code: [ges-uves-mk-audit](https://github.com/TirtheshJani/ges-uves-mk-audit).
+The audit method comes from my stellar-spectra paper, "A masked-line ablation audit of a LightGBM F/G/K temperature-class classifier for Gaia-ESO UVES spectra: what survives, and a train-test scale mismatch" (independent research paper, October 2026; code, model and data at [doi:10.5281/zenodo.23482245](https://doi.org/10.5281/zenodo.23482245)). Code: [ges-uves-mk-audit](https://github.com/TirtheshJani/ges-uves-mk-audit).
 
 ## Author
 
